@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card Samuel Techton</title>
+    <style>
+
+        /* FUENTES */
+        @font-face {
+            font-family: 'Inter';
+            src: url('inter/Inter.ttf') format('truetype');
+            font-display: swap;
+        }
+
+        body {
+            background-color: #583db1; /* FONDO MORADOO */
+            font-family: 'Inter', sans-serif;
+            display: flex;
+            justify-content: center;    
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* BORDE NARANJAA */
+        .card {
+            width: 260px;
+            border-radius: 24px;
+            border: 5px solid #f7a35c;
+            overflow: hidden;
+            position: relative;
+            background-color: transparent;
+        }
+
+        .card_foto {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            object-position: top;
+            display: block;
+        }
+
+        /* CAJAA GRIS */
+        .card_cuerpo {
+            background-color: #414141;
+            border-radius: 20px;
+            margin-top: -30px;
+            padding: 24px 20px 24px;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .card_nombre {
+            color: #f7a35c;
+            font-size: 15px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .card_descripcion {
+            color: #d0d0d0;
+            font-size: 12px;
+            line-height: 1.6;
+            margin-bottom: 18px;
+        }
+
+        /* BOTON*/
+        .card_boton {
+            background-color: #f7a35c;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            padding: 9px 36px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: default;
+            pointer-events: none;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="card"> <!-- BORDESITO NARANJA -->
+        <img class="card_foto" src="images.jpg" alt="Samuel Techton">
+        <div class="card_cuerpo"> <!-- CAJA GRIS -->
+            <p class="card_nombre">Samuel Techton</p>
+            <p class="card_descripcion">Software engineer with a knack for problem-solving, I thrive on coding challenges and crafting elegant solutions.</p>
+            <button class="card_boton">Follow</button> <!-- BOTONSITO -->
+        </div>
+    </div>
+
+</body>
+</html>
